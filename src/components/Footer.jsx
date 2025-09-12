@@ -4,52 +4,62 @@ export const Footer =() =>{
     return (
         <>
         
-            <footer>
+            <footer className='flex flex-row items-center justify-center gap-[170px] bg-blue-950 mt-[-30px] p-[30px]'>
 
-                <div>
+                <div className='flex flex-col items-center justify-center gap-[80px]'>
 
-                    <img src={logo} alt="" />
+                    <img src={logo} alt="" className="invert brightness-0"/>
 
-                    <span>
+                    <span className='flex flex-row items-center justify-center gap-[20px]'>
 
-                        <i class="bi bi-facebook"><a href="#">facebook</a></i>
+                        <i className ="bi bi-facebook text-white"></i>
 
-                        <i class="bi bi-youtube"><a href="#">Youtube</a></i>
+                        <i className="bi bi-youtube text-white"></i>
 
-                        <i class="bi bi-twitter-x"><a href="#">X </a></i>
+                        <i className ="bi bi-twitter-x text-white"></i>
 
-                        <i class="bi bi-pinterest"><a href="#">Pinterest</a></i>
+                        <i className="bi bi-pinterest text-white"></i>
 
-                        <i class="bi bi-instagram"><a href="#">Instagram</a></i>
+                        <i className="bi bi-instagram text-white"></i>
 
                     </span>
 
                 </div>
 
-                <div>
-                      <ul className='flex flex-row gap-[40px]'>
+                <div className='flex flex-row items-center justify-center  gap-[50px] '>
 
-                            <li> <a href="#" className='text-blue-950 font-bold'>Pricing</a> </li>
+                      <ul className='flex flex-col gap-[20px]'>
+
+                            <li> <a href="#" className='text-white font-bold'>Home</a> </li>
                     
-                            <li> <a href="#" className='text-blue-950 font-bold'>Product</a> </li>
+                            <li> <a href="#" className='text-white font-bold'>Pricing</a> </li>
 
-                            <li> <a href="#"className='text-blue-950 font-bold'>About us</a> </li>
+                            <li> <a href="#"className= ' text-white  font-bold'>Products</a> </li>
 
-                            <li> <a href="#" className='text-blue-950 font-bold'>Careers</a> </li>
+                            <li> <a href="#" className='text-white font-bold'>About us</a> </li>
 
-                            <li> <a href="#" className='text-blue-950 font-bold'>Community</a> </li>
+                    </ul>
 
+                      <ul className='flex flex-col gap-[40px]'>
+
+                            <li> <a href="#" className='text-white font-bold'>Careers</a> </li>
+                    
+                            <li> <a href="#" className='text-white font-bold'>Community</a> </li>
+
+                            <li> <a href="#"className= ' text-white  font-bold'>Privacy Policy</a> </li>
+
+                           
                     </ul>
 
                 </div>
                 
                 <div>
 
-                    <form title="email"  id="email-form">
+                    <form title="email"  id="email-form" className='flex flex-row items-center gap-[20px]'>
 
-                        <input title="email input" type="text" id="email" placeholder="Updates in your inbox..."/>
+                        <input title="email input" type="text" id="email" placeholder="Updates in your inbox..." className="px-[8px] py-[10px] rounded-[40px] border border-gray-300 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-orange-500 bg-[whitesmoke]"/>
 
-                        <button type="submit">GO</button>
+                        <button type="submit" className='bg-orange-500 py-[3px] px-[15px] rounded-[20px] font-bold text-white'>GO</button>
 
                         <small></small>
 
